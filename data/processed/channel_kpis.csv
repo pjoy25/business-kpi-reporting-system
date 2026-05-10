@@ -1,0 +1,4 @@
+channel,total_revenue,total_cost,gross_profit,total_orders,total_units,unique_customers,returned_orders,profit_margin,average_order_value,return_rate
+Online,831931.32,458652.48,373278.84,391,2567,255,26,0.4487,2127.7016,0.0665
+Partner,807246.59,432349.64,374896.95,387,2437,265,22,0.4644,2085.9085,0.0568
+Retail,898751.16,494554.72,404196.44,422,2787,291,29,0.4497,2129.7421,0.0687
